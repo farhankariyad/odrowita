@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+:root {
+  /*  Brand Colors */
+
+  --primary: #0f4c81;
+  --primary-hover: #066ed0;
+  --primary-light: #dbeafe;
+
+  /* Background Colors */
+
+  --background: #f8fafc;
+  --surface: #ffffff;
+
+  /* Text Colors */
+
+  --heading: #0f172a;
+  --text: #1e293b;
+  --text-secondary: #475569;
+
+  /* Border & Effects */
+
+  --border: #e2e8f0;
+  --radius: 10px;
+  --shadow: 0 8px 30px rgba(15, 76, 129, 0.08);
+}
+
+/* Global Styles */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.container-custom {
+  max-width: 1200px;
+  margin: auto;
+  padding-inline: 24px;
+}
+
+/* Typography */
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/*  Theme Utility Classes */
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-primary-light {
+  color: var(--primary-light);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.bg-primary-light {
+  background-color: var(--primary-light);
+}
+
+.border-primary {
+  border-color: var(--primary);
+}
+
+.badge-primary {
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+.card-primary {
+  background-color: var(--primary-light);
+}
+
+.icon-primary {
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+/* Hover Effects */
+
+.hover-text-primary:hover {
+  color: var(--primary);
+}
+
+.social-icon {
+  transition: background-color 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: var(--primary);
+}
+
+.why-card {
+  transition: all 0.3s ease;
+}
+
+.why-card:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.why-card:hover .why-card-text {
+  color: var(--primary-light);
+}
+
+/* Buttons */
+
+.primary-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.secondary-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background-color: var(--primary);
+  color: white;
+}
